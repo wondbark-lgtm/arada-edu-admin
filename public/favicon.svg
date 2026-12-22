@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="leftWingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+
+    <linearGradient id="leftWingInnerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#0369A1" stop-opacity="0.3"/>
+    </linearGradient>
+
+    <linearGradient id="rightWingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="45%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+
+    <linearGradient id="rightWingInnerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#B45309" stop-opacity="0.3"/>
+    </linearGradient>
+
+    <linearGradient id="capTopLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+
+    <linearGradient id="capTopDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+
+    <linearGradient id="capRimGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+
+    <linearGradient id="tasselGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="60%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+
+    <radialGradient id="sparkGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="35%" stop-color="#BAE6FD"/>
+      <stop offset="70%" stop-color="#0284C7" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#0369A1" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="orbitGradCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.2"/>
+    </linearGradient>
+
+    <linearGradient id="orbitGradGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0.2"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="coreBloom" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="6" result="blur1"/>
+      <feGaussianBlur in="SourceGraphic" stdDeviation="14" result="blur2"/>
+      <feMerge>
+        <feMergeNode in="blur2"/>
+        <feMergeNode in="blur1"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="subtleShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- ═════════ 1. OPEN BOOK WINGS OF KNOWLEDGE (የእውቀት ክንፎች) ═════════ -->
+  <g filter="url(#subtleShadow)">
+    <!-- LEFT WING (Cyber Cyan - Technology & AI) -->
+    <!-- Outer Main Feather / Page -->
+    <path d="M 256 434 C 190 430, 92 380, 68 280 C 58 238, 76 208, 108 214 C 146 220, 186 280, 246 298 C 252 300, 256 304, 256 312 Z"
+          fill="url(#leftWingGrad)"/>
+    
+    <!-- Left Inner Layered Page -->
+    <path d="M 256 424 C 204 414, 126 364, 108 290 C 100 258, 114 238, 138 244 C 172 252, 206 304, 252 322 Z"
+          fill="url(#leftWingInnerGrad)"/>
+
+    <!-- Left Accent Crest Feather -->
+    <path d="M 256 390 C 220 380, 156 338, 148 290 C 176 296, 218 336, 254 348 Z"
+          fill="#38BDF8" opacity="0.6"/>
+
+
+    <!-- RIGHT WING (Amber Gold - Ethiopian Wisdom & Excellence) -->
+    <!-- Outer Main Feather / Page -->
+    <path d="M 256 434 C 322 430, 420 380, 444 280 C 454 238, 436 208, 404 214 C 366 220, 326 280, 266 298 C 260 300, 256 304, 256 312 Z"
+          fill="url(#rightWingGrad)"/>
+
+    <!-- Right Inner Layered Page -->
+    <path d="M 256 424 C 308 414, 386 364, 404 290 C 412 258, 398 238, 374 244 C 340 252, 306 304, 260 322 Z"
+          fill="url(#rightWingInnerGrad)"/>
+
+    <!-- Right Accent Crest Feather -->
+    <path d="M 256 390 C 292 380, 356 338, 364 290 C 336 296, 294 336, 258 348 Z"
+          fill="#FDE047" opacity="0.6"/>
+
+    <!-- Central Book Spine / Pillar of Wisdom -->
+    <path d="M 252 312 Q 256 310 260 312 L 259 444 Q 256 446 253 444 Z"
+          fill="#E2E8F0" opacity="0.9"/>
+  </g>
+
+
+  <!-- ═════════ 2. SCIENCE ATOMIC ORBITS (የሳይንስ ምህዋር) ═════════ -->
+  <g opacity="0.85">
+    <!-- Left Incline Orbit -->
+    <ellipse cx="256" cy="300" rx="100" ry="32"
+             fill="none" stroke="url(#orbitGradCyan)" stroke-width="2.5" stroke-dasharray="8 4"
+             transform="rotate(-24 256 300)"/>
+
+    <!-- Right Incline Orbit -->
+    <ellipse cx="256" cy="300" rx="100" ry="32"
+             fill="none" stroke="url(#orbitGradGold)" stroke-width="2.5" stroke-dasharray="8 4"
+             transform="rotate(24 256 300)"/>
+
+    <!-- Orbiting Nodes (Data / Electrons) -->
+    <circle cx="168" cy="274" r="4.5" fill="#38BDF8" filter="url(#coreBloom)"/>
+    <circle cx="344" cy="326" r="4.5" fill="#F59E0B" filter="url(#coreBloom)"/>
+  </g>
+
+
+  <!-- ═════════ 3. CENTRAL AI NEURAL SPARK (የ AI ብርሃን) ═════════ -->
+  <g filter="url(#coreBloom)">
+    <!-- Radial Ambient Aura -->
+    <circle cx="256" cy="300" r="40" fill="url(#sparkGlow)" opacity="0.8"/>
+
+    <!-- 4-Point Concave Neural Spark (Primary) -->
+    <path d="M 256 242 Q 256 300 198 300 Q 256 300 256 358 Q 256 300 314 300 Q 256 300 256 242 Z"
+          fill="#FFFFFF"/>
+
+    <!-- 4-Point Minor Spark (Rotated 45 degrees) -->
+    <path d="M 256 264 Q 256 300 220 300 Q 256 300 256 336 Q 256 300 292 300 Q 256 300 256 264 Z"
+          fill="#38BDF8" opacity="0.9"
+          transform="rotate(45 256 300)"/>
+
+    <!-- White Diamond Specular Core -->
+    <circle cx="256" cy="300" r="5" fill="#FFFFFF"/>
+  </g>
+
+
+  <!-- ═════════ 4. THE GRADUATION MORTARBOARD CAP (የምርቃት ቆብ) ═════════ -->
+  <g filter="url(#subtleShadow)">
+    <!-- Cap Neck / Under Skull Band -->
+    <path d="M 194 158 Q 256 196 318 158 L 318 184 Q 256 222 194 184 Z"
+          fill="#0F172A"/>
+    <path d="M 194 180 Q 256 218 318 180"
+          stroke="url(#capRimGrad)" stroke-width="2.5" fill="none"/>
+
+    <!-- 3D Mortarboard Top: Left Facet (Light-catching) -->
+    <path d="M 256 64 L 102 126 L 256 186 L 256 64 Z"
+          fill="url(#capTopLight)"/>
+
+    <!-- 3D Mortarboard Top: Right Facet (Deep Shadow) -->
+    <path d="M 256 64 L 410 126 L 256 186 L 256 64 Z"
+          fill="url(#capTopDark)"/>
+
+    <!-- Cap Perimeter Glowing Rim Trim -->
+    <path d="M 256 64 L 410 126 L 256 186 L 102 126 Z"
+          fill="none" stroke="url(#capRimGrad)" stroke-width="3.5" stroke-linejoin="round"/>
+
+    <!-- Central Gold Rivet Button -->
+    <ellipse cx="256" cy="125" rx="8" ry="6" fill="#FBBF24"/>
+    <ellipse cx="256" cy="124" rx="4" ry="2.5" fill="#FFFFFF"/>
+
+    <!-- Golden Ribbon & Hanging Tassel (የወርቅ ዘለላ) -->
+    <!-- Sweeping Tassel Ribbon -->
+    <path d="M 256 125 C 298 126, 360 136, 404 168"
+          fill="none" stroke="url(#tasselGrad)" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Tassel Ring Connector -->
+    <circle cx="405" cy="169" r="4" fill="#F59E0B"/>
+
+    <!-- Tassel Silk Cone & Strands -->
+    <path d="M 401 172 L 414 176 L 426 220 C 420 224, 400 224, 394 220 Z"
+          fill="url(#tasselGrad)"/>
+    <line x1="400" y1="220" x2="397" y2="234" stroke="#FBBF24" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="406" y1="222" x2="406" y2="237" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="412" y1="222" x2="414" y2="235" stroke="#FDE047" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="418" y1="220" x2="422" y2="233" stroke="#D97706" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>

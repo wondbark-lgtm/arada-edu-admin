@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "arada-edu-tech"
+  },
+  "targets": {
+    "arada-edu-tech": {
+      "hosting": {
+        "portal": [
+          "arada-portal"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
